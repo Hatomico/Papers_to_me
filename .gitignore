@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Empaquetado / PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Datos locales y temporales de la aplicación
+estado_mesa.json
+estado_mesa.json.bak
+estado_mesa.json.tmp
+imagenes_mesa/
+_respaldo_version_antigua/
+
+# Sistema operativo (Windows)
+desktop.ini
+Thumbs.db
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo

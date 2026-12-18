@@ -38,6 +38,8 @@ mesa_inspeccion/
 ├── ejecutar.bat             # Lanzador rápido para Windows
 ├── requirements.txt         # Dependencias del proyecto
 ├── LICENSE                  # Licencia MIT
+├── docs/                    # Recursos gráficos para documentación
+│   └── captura.jpg          # Captura de pantalla de la aplicación
 ├── models/                  # Modelos de datos y renderizado de cada elemento
 │   ├── base.py              # Clase base Documento y utilidades de geometría
 │   ├── carpeta_amarilla.py  # Carpeta contenedora con pestaña editable
@@ -117,10 +119,7 @@ La aplicación guarda automáticamente el estado completo del escritorio cada 3 
 
 ## Capturas de pantalla
 
-<!-- Agrega tus capturas en la carpeta docs/ y descomenta la línea inferior -->
-<!-- ![Mesa de Inspección Burocrática](docs/captura.png) -->
-
-*Próximamente: capturas de pantalla del escritorio en funcionamiento.*
+![Mesa de Inspección Burocrática](docs/captura.jpg)
 
 ---
 
